@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - GROQ_API_KEY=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
